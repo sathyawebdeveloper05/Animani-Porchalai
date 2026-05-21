@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description"
+    content="Animani Porchalai - Premium jewellery since 1974 in Pattukkottai. Exquisite gold, silver & diamond collections. BIS hallmark, lifetime exchange.">
+  <title>Animani Porchalai | Premium Jewellery Pattukkottai</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+    rel="stylesheet">
+  <link rel="shortcut icon" href="logo-animani.jpg" type="image/jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo-area">
+        <div class="logo-img">
+          <img src="logo-animani.jpg" alt="logo">
+        </div>
+        <span class="brand-name">Animani Porchalai</span>
+      </div>
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rates">Gold Rates</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="header-right">
+        <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+        <button id="langToggle" class="lang-btn">தமிழ்</button>
+        <div class="datetime" id="datetime">--:-- --</div>
+        <div class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <div class="hero-carousel" id="home">
+    <div class="carousel-slide active" style="background-image: url('gold1.jpg');">
+      <div class="slide-content">
+        <h1>Gold Jewellery Elegance</h1>
+        <p>Discover timeless masterpieces crafted for royalty</p><a href="#contact" class="btn-primary">Explore Now</a>
+      </div>
+    </div>
+    <div class="carousel-slide" style="background-image: url('diamond2.jpg');">
+      <div class="slide-content">
+        <h1>Silver Radiance</h1>
+        <p>Intricate silver jewellery for everyday grace</p><a href="#contact" class="btn-primary">Discover</a>
+      </div>
+    </div>
+    <div class="carousel-slide" style="background-image: url('silver2.jpg');">
+      <div class="slide-content">
+        <h1>Diamond Luxury</h1>
+        <p>Celebrate life with certified brilliant diamonds</p><a href="#contact" class="btn-primary">View
+          Collection</a>
+      </div>
+    </div>
+    <div class="carousel-dots">
+      <div class="dot active" data-slide="0"></div>
+      <div class="dot" data-slide="1"></div>
+      <div class="dot" data-slide="2"></div>
+    </div>
+  </div>
+
+  <!-- Video Showcase -->
+  <section class="video-section">
+    <div class="container">
+      <h2 class="section-title">Moments Cast in Gold</h2>
+      <div class="video-grid">
+        <div class="video-card" data-video="Xfj7bBp9bLc">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600"
+              alt="Bridal">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-info">
+            <h3>Bridal Elegance</h3>
+            <p>Experience our bridal suite</p>
+          </div>
+        </div>
+        <div class="video-card" data-video="WG5is3N2dPA">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600"
+              alt="Craft">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-info">
+            <h3>Art of Handcrafting</h3>
+            <p>Master artisans at work</p>
+          </div>
+        </div>
+        <div class="video-card" data-video="2hcS1uprwZ0">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600"
+              alt="Joy">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-info">
+            <h3>Moments of Joy</h3>
+            <p>Real customer stories</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <img src="about-img.jpeg" alt="Showroom" class="about-img">
+        <div class="about-content">
+          <h3>OUR HERITAGE</h3>
+          <h2>Where Tradition Meets Timeless Craftsmanship</h2>
+          <p>At Animani Porchalai, we craft jewellery that reflects tradition, purity, and timeless elegance. Every
+            piece is designed to celebrate life's most precious moments with trust and premium craftsmanship. Since
+            1974, we have been the hallmark of excellence in Pattukkottai.</p>
+          <a href="#contact" class="btn-outline" style="margin-top:20px; display:inline-block;">Discover Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gold Rates -->
+  <section id="rates" class="rates-section">
+    <div class="container">
+      <h2 class="section-title">Today's Gold & Silver Rates</h2>
+      <div class="rates-grid" id="ratesGrid"></div>
+      <p class="rate-note" style="text-align:center; margin-top:20px;" id="rateTimestamp">*Live market rates, hallmark
+        certified</p>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-section">
+    <div class="container">
+      <h2 class="section-title">Why Animani Porchalai</h2>
+      <div class="why-grid">
+        <div class="why-card"><i class="fas fa-medal"></i>
+          <h3>100% Certified</h3>
+          <p>BIS hallmark & international certifications</p>
+        </div>
+        <div class="why-card"><i class="fas fa-hand-holding-heart"></i>
+          <h3>Lifetime Trust</h3>
+          <p>Trusted by 50,000+ families across Tamil Nadu</p>
+        </div>
+        <div class="why-card"><i class="fas fa-gem"></i>
+          <h3>Lifetime Exchange</h3>
+          <p>Exchange your jewellery anytime</p>
+        </div>
+      </div>
+      <div class="highlight-text">✨ Join thousands of happy customers – start your jewellery journey today. ✨</div>
+      <div style="text-align:center; margin-top:20px;"><a href="#contact" class="btn-primary">Shop Now <i
+            class="fas fa-arrow-right"></i></a></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="reviews" class="testimonials-section">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <h3>Meena K.</h3>
+          <div class="stars">★★★★★</div>
+          <p>Exquisite designs! Bought my wedding set, every piece is a masterpiece.</p>
+        </div>
+        <div class="testimonial-card">
+          <h3>Rajesh S.</h3>
+          <div class="stars">★★★★★</div>
+          <p>Trustworthy gold rates and exceptional service.</p>
+        </div>
+        <div class="testimonial-card">
+          <h3>Divya R.</h3>
+          <div class="stars">★★★★☆</div>
+          <p>Unique silver collection, daily wear elegance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Visit Our Showroom</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-card"><i class="fas fa-store"></i>
+            <div>
+              <h3>Showroom</h3>
+              <p>113, Chinnayya Street, near Clock Tower, Pattukkottai, Tamil Nadu - 614601</p>
+            </div>
+          </div>
+          <div class="contact-card"><i class="fas fa-phone-alt"></i>
+            <div>
+              <h3>Phone</h3>
+              <p>+91 63698 56420 / +91 99430 09659</p>
+            </div>
+          </div>
+          <div class="contact-card"><i class="fas fa-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p>hello@animaniporchalai.com</p>
+            </div>
+          </div>
+          <div class="contact-card"><i class="fas fa-clock"></i>
+            <div>
+              <h3>Hours</h3>
+              <p>Mon - Sat: 10AM - 8PM | Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+        <div class="map-container"><iframe
+            src="https://maps.google.com/maps?q=Pattukkottai%2C%20Tamil%20Nadu%2C%20India&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Animani Porchalai</h4>
+        <p>Pattukkottai's most trusted jewellers since 1974.</p>
+        <div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i
+              class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i
+              class="fab fa-whatsapp"></i></a></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul style="list-style: none; text-decoration: none;">
+          <li><a href="#home" style="color:#B0B8C5;">Home</a></li>
+          <li><a href="#about" style="color:#B0B8C5;">About</a></li>
+          <li><a href="#rates" style="color:#B0B8C5;">Gold Rates</a></li>
+          <li><a href="#reviews" style="color:#B0B8C5;">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <div class="newsletter"><input type="email" placeholder="Your email"><button class="btn-primary"
+            style="padding:10px 20px;">Subscribe</button></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Animani Porchalai. All Rights Reserved. Crafted with elegance in Pattukkottai.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919944561827?text=I'm%20interested%20in%20premium%20jewellery" class="whatsapp-float"
+    target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="video-modal"><span class="close-modal">&times;</span><iframe id="youtubeFrame"
+      class="modal-content" width="800" height="450" frameborder="0" allow="autoplay; encrypted-media"
+      allowfullscreen></iframe></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
